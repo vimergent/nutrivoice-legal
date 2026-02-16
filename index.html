@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoxCal 0x1 - Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #1d1d1f;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: #fff;
+        }
+        h1 { font-size: 28px; margin-bottom: 8px; }
+        h2 { font-size: 20px; margin-top: 32px; margin-bottom: 12px; }
+        p, li { font-size: 15px; margin-bottom: 12px; }
+        ul { padding-left: 20px; }
+        .updated { color: #86868b; font-size: 14px; margin-bottom: 32px; }
+        .highlight { background: #f5f5f7; padding: 16px; border-radius: 8px; margin: 16px 0; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: February 16, 2026</p>
+
+    <p>VoxCal 0x1 ("the App") is developed by SUXENIA. We take your privacy seriously. This policy explains what data the App collects, how it is used, and your rights.</p>
+
+    <div class="highlight">
+        <strong>Key principle:</strong> VoxCal 0x1 is designed to keep your data on your device. All voice processing and nutrition analysis happen entirely on your iPhone using Apple's on-device AI. No audio, transcripts, or food logs are sent to external servers.
+    </div>
+
+    <h2>1. Data We Collect</h2>
+
+    <p><strong>Nutrition logs (stored locally on your device)</strong></p>
+    <ul>
+        <li>Food names, quantities, and nutritional values you log</li>
+        <li>Daily nutrition goals you set</li>
+        <li>Meal timestamps and history</li>
+    </ul>
+    <p>This data is stored in your device's local database using Apple's SwiftData framework. It is never transmitted to any server.</p>
+
+    <p><strong>Crash and diagnostic data</strong></p>
+    <ul>
+        <li>If the App crashes, anonymous crash reports are sent to our self-hosted error tracking service (GlitchTip, a Sentry-compatible platform hosted at crash.starkproperties.cloud).</li>
+        <li>Crash reports include: device model, iOS version, app version, and stack traces.</li>
+        <li>Crash reports do <strong>not</strong> include: your name, email, food logs, voice recordings, transcripts, or any personally identifiable information.</li>
+        <li>We explicitly strip all user-identifiable data from crash reports before they are sent.</li>
+    </ul>
+
+    <h2>2. Data We Do NOT Collect</h2>
+    <ul>
+        <li><strong>Voice recordings</strong> &mdash; Audio is processed on-device by Apple's Speech framework and is never stored or transmitted.</li>
+        <li><strong>Transcripts</strong> &mdash; Speech-to-text output is processed on-device and is not permanently stored.</li>
+        <li><strong>Location data</strong> &mdash; The App does not request or use your location.</li>
+        <li><strong>Contacts, photos, or other personal data</strong> &mdash; The App does not access these.</li>
+        <li><strong>Advertising identifiers</strong> &mdash; The App contains no advertising and does not track you.</li>
+        <li><strong>Analytics or usage tracking</strong> &mdash; We do not use any analytics SDKs beyond crash reporting.</li>
+    </ul>
+
+    <h2>3. Device Permissions</h2>
+    <p>The App requests the following permissions, which you can revoke at any time in Settings:</p>
+    <ul>
+        <li><strong>Microphone</strong> &mdash; Used for voice-based meal logging. Audio is processed on-device in real time and is never recorded or stored.</li>
+        <li><strong>Speech Recognition</strong> &mdash; Used for on-device transcription of your voice input. Apple's speech recognition runs entirely on your iPhone.</li>
+    </ul>
+
+    <h2>4. Third-Party Services</h2>
+    <p>The App uses one third-party service:</p>
+    <ul>
+        <li><strong>Sentry (via self-hosted GlitchTip)</strong> &mdash; For anonymous crash reporting only. No personal data is included. Our GlitchTip instance is hosted on infrastructure we control (crash.starkproperties.cloud).</li>
+    </ul>
+    <p>The App does not use any advertising networks, analytics platforms, social media SDKs, or cloud AI services.</p>
+
+    <h2>5. Data Retention and Deletion</h2>
+    <ul>
+        <li><strong>Nutrition logs:</strong> Stored on your device until you delete them. Use Settings &gt; Clear All Data to remove all logs.</li>
+        <li><strong>Crash reports:</strong> Retained on our server for up to 90 days, then automatically deleted.</li>
+    </ul>
+    <p>Deleting the App from your device removes all locally stored data permanently.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>The App is not directed at children under 13. We do not knowingly collect data from children.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>We may update this policy from time to time. Changes will be posted on this page with an updated date. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+
+    <h2>8. Contact</h2>
+    <p>If you have questions about this privacy policy or your data, contact us at:</p>
+    <p><strong>Email:</strong> privacy@starkproperties.cloud</p>
+
+</body>
+</html>
